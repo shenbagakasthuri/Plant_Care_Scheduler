@@ -1,0 +1,38 @@
+.about-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+  line-height: 1.8;
+}
+
+.about-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #2e7d32;
+}
+
+.about-intro {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+.about-features ul,
+.about-why ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.about-mission {
+  margin-top: 2rem;
+}
+
+.about-quote {
+  margin-top: 2rem;
+  font-style: italic;
+  font-size: 1.2rem;
+  text-align: center;
+  color: #388e3c;
+}

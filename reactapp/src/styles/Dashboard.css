@@ -1,0 +1,2 @@
+/* minimal, page-level spacing */
+h1 { margin: 12px 0 16px 0; color: var(--text-dark); }

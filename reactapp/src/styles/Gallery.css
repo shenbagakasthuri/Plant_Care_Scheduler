@@ -1,0 +1,12 @@
+.gallery-page { padding: 20px; }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 200px);
+  gap: 15px;
+}
+.gallery-grid img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}

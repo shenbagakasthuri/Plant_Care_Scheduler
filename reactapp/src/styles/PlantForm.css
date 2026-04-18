@@ -1,0 +1,26 @@
+.plant-form {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  flex-wrap:wrap;
+  margin-bottom:14px;
+}
+
+.plant-form input[type="text"],
+.plant-form input[type="date"],
+.plant-form input:not([type]) {
+  padding:8px 10px;
+  border-radius:8px;
+  border:1px solid var(--muted);
+  min-width:160px;
+  font-size:0.95rem;
+}
+
+.btn.primary {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding:8px 12px;
+  border-radius:10px;
+  cursor:pointer;
+}
